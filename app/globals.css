@@ -1,0 +1,45 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  background-color: #F6F1E4;
+  color: #1B2340;
+}
+
+/* Signature element: a thin repeating geometric lattice, used once as a divider */
+.lattice-divider {
+  height: 14px;
+  width: 100%;
+  background-image: repeating-linear-gradient(
+      45deg,
+      #C77D2E 0px,
+      #C77D2E 1.5px,
+      transparent 1.5px,
+      transparent 10px
+    ),
+    repeating-linear-gradient(
+      -45deg,
+      #C77D2E 0px,
+      #C77D2E 1.5px,
+      transparent 1.5px,
+      transparent 10px
+    );
+  opacity: 0.55;
+}
+
+:focus-visible {
+  outline: 2px solid #C77D2E;
+  outline-offset: 2px;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  * {
+    animation-duration: 0.01ms !important;
+    transition-duration: 0.01ms !important;
+  }
+}
